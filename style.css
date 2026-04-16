@@ -1,0 +1,349 @@
+/**{
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial;
+    margin: 0;
+    height: 100px;
+    width: 100%;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    background: rgba(255,255,255,0.1);
+    -webkit-backdrop-filter: blur(10px);
+    padding: 10px;
+    border: 1px solid rgba(255,255,255,0.2);
+}
+main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 100%;
+    width: 100%;
+    flex:1;
+}
+header{
+    background-color: #5a5959;
+    color: white;
+    padding:10px;
+    text-align: center;
+    text-shadow: 3px 2px black;
+}
+nav{
+    background-color:rgb(27, 27, 87);
+    padding: 20px;
+    text-align: center;
+}
+nav a{
+    color:blue;
+    margin: 10px;
+    text-decoration: none;
+    display: inline;
+    transition: 0.2s;
+    padding: 10px;
+    text-shadow: 2px 2px black;
+
+}
+nav a:visited{
+    color:rgb(119, 10, 119);
+}
+nav a:hover{
+    color:rgb(11, 182, 111);
+    margin: 10px;
+    text-decoration: none;
+}
+table{
+    margin-left: 50px;
+    width: 60%;
+}
+table ,td,th{
+    border: 3px solid black;
+}
+th ,tr,td{
+    padding: 5px;
+    text-align: center;
+}
+form{
+    margin-top: 20px;
+    margin-left: 50px;
+}
+footer {
+  background-color: #777;
+  padding: 20px;
+  text-align: center;
+  color: white;
+}*/
+body{
+    direction: ltr;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background-color: #f8f9fa;
+    color: #0c0c0c;
+}
+header{
+    background-color: #5a5959;
+    color: white;
+    padding:10px;
+    text-align: center;
+    text-shadow: 3px 2px black;
+    border-bottom-left-radius: 50px;  /* انحناء الحافة السفلية اليسرى */
+    border-bottom-right-radius: 50px; /* انحناء الحافة السفلية اليمنى */
+    
+    /* اختياري: ظل خفيف عشان يبين الانحناء */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1); 
+    margin-bottom: 20px; /* مسافة بسيطة قبل الناف بار */
+}
+nav{
+    padding: 10px;
+    text-align: center;
+    background-color: #eee;
+}
+nav a{
+    color:blue;
+    margin: 10px;
+    text-decoration: none;
+    display: inline;
+    transition: 0.2s;
+    padding: 10px;
+    text-shadow: 1px 1px black;
+}
+nav a:visited{
+    color:rgb(119, 10, 119);
+}
+nav a:hover{
+    color:rgb(11, 182, 111);
+    margin: 10px;
+    text-decoration: none;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+th {
+    background-color: #6c5ce7;
+    color: white;
+    padding: 15px;
+}
+
+/*tr:nth-child(odd) {
+    background-color: #ffffff; /* لون أبيض */
+
+
+/* 2. تمييز العمود الأول من اليسار (العمود الرئيسي) */
+/* نستخدم td:first-child للوصول لأول خلية في كل صف */
+td:first-child {
+    font-weight: bold;
+    color: #6c5ce7;
+    background-color: rgba(108, 92, 231, 0.05); /* خلفية بنفسجية خفيفة جداً */
+    border-left: 4px solid #6c5ce7; /* خط جانبي يميزه كعمود رئيسي */
+}
+
+/* تنسيق الخلايا العادي */
+td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+/* تأثير الماوس عند الوقوف على الصف */
+tr:hover {
+    background-color: #e9e7ff !important; /* لون تمييز عند التمرير */
+    transition: 0.2s;
+}
+table{
+    background: rgba(255, 255, 255, 0.2); 
+    
+    /* 2. التغبيش (البلور): الرقم ده كل ما زاد زاد التغبيش */
+    backdrop-filter: blur(100px);
+    -webkit-backdrop-filter: blur(10px); /* لدعم متصفح سفاري */
+
+    /* 3. الحدود: يفضل تكون شفافة وخفيفة عشان تظهر تأثير الزجاج */
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    
+    /* باقي التنسيقات اللي عملناها */
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 15px;
+}
+
+/* ملاحظة مهمة: لو الجدول بلوري، لازم الصفوف الملونة (Zebra) تكون شفافة برضه */
+/*tr:nth-child(even) {
+    background-color: rgba(255, 255, 255, 0.1); 
+}*/
+form{
+    max-width: 450px;
+    margin: 40px auto;
+    padding: 30px;
+    
+    /* تأثير البلور (Glassmorphism) */
+    background: rgba(255, 255, 255, 0.15); /* شفافية بيضاء خفيفة */
+    backdrop-filter: blur(12px); /* درجة التغبيش */
+    -webkit-backdrop-filter: blur(12px);
+    
+    /* الحواف والحدود */
+    border-radius: 20px; /* حواف منحنية شيك */
+    border: 1px solid rgba(8, 7, 7, 0.2); /* حدود زجاجية خفيفة */
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1); /* ظل ناعم للعمق */
+}
+form input, form select, form textarea {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    background: rgba(0, 0, 0, 0.1); /* حقول شفافة */
+    border: 1px solid rgba(17, 15, 15, 0.2);
+    border-radius: 10px;
+    color: white; /* لون الكتابة */
+    outline: none;
+    transition: 0.3s;
+}
+
+/* تغيير لون الكلام المؤقت (Placeholder) */
+form input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+/* تأثير عند الضغط على الحقل (Focus) */
+form input:focus, form select:focus {
+    background: rgba(255, 255, 255, 0.2);
+    border-color: #6c5ce7; /* لون التمييز */
+    box-shadow: 0 0 10px rgba(108, 92, 231, 0.3);
+}
+
+/* تنسيق الزرار */
+form button {
+    width: 100%;
+    padding: 15px;
+    background: #6c5ce7;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    text-transform: uppercase;
+}
+
+form button:hover {
+    background: #5b4cc4;
+    transform: translateY(-10px); /* حركة بسيطة لفوق */
+    box-shadow: 0 5px 15px rgba(108, 92, 231, 0.4);
+}
+    section ul {
+    list-style: none;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 0;
+}
+
+/* تنسيق كل عنصر (كارت) في القائمة */
+ ul li {
+    /* تأثير البلور (Glassmorphism) */
+    background: rgba(12, 12, 12, 0.12);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    
+    /* التنسيق الخارجي */
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: rgb(8, 8, 8);
+    
+    /* ترتيب المحتوى داخلياً */
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    transition: transform 0.3s ease, background 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* تأثير عند تمرير الماوس على العنصر */
+ ul li:hover {
+    transform: translateY(-10px);
+    background: rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+}
+
+/* تنسيق الرموز أو الإيموجي داخل الليست */
+ ul li span {
+    font-size: 1.5rem;
+    background: rgba(10, 10, 10, 0.3); /* خلفية بلون البراند للرمز */
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+}
+
+/* تنسيق النصوص داخل الليست */
+ ul li strong {
+    display: block;
+    color: #0d0d0e; /* لون فاتح للعناوين الجانبية */
+    font-size: 0.9rem;
+    margin-bottom: 5px;
+}
+@media (max-width: 768px) {
+    section {
+        padding: 20px 5%; /* تقليل المساحات الجانبية */
+    }
+    
+    nav ul {
+        gap: 15px; /* تقليل المسافات بين روابط الناف بار */
+    }
+}
+
+/* --- للشاشات الصغيرة (الموبايل) --- */
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 1.2rem; /* تصغير حجم الخط */
+    }
+
+    nav ul {
+        flex-direction: column; /* الروابط تيجي تحت بعض بدل جنب بعض */
+        text-align: center;
+        gap: 10px;
+    }
+
+    table {
+        display: block; /* تخلي الجدول قابل للسكرول بالعرض */
+        overflow-x: auto;
+    }
+
+    form {
+        width: 95%; /* الفورم ياخد مساحة الشاشة كلها */
+        padding: 15px;
+    }
+}
+footer {
+    /* تأثير البلور والألوان */
+    background: rgba(45, 52, 54, 0.8); /* لون داكن شفاف شوية */
+    backdrop-filter: blur(10px);
+    color: white;
+    
+    /* الانحناء العلوي */
+    border-radius: 50px 50px 0 0; /* انحناء من فوق بس */
+    
+    padding: 20px 10%;
+    margin-top: 50px; /* مسافة بينه وبين المحتوى */
+    text-align: center;
+}
+
+/* تقسيم المحتوى داخل الفووتر */
+footer div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap; /* عشان ينزل تحت بعضه في الموبايل */
+    gap: 10px;
+}
+
+footer p {
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
